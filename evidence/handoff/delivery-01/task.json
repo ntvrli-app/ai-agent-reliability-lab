@@ -1,0 +1,24 @@
+{
+  "schema": "aet.task/v1",
+  "id": "docs-checker",
+  "objective": "Implement the offline checker and produce the exact broken-site diagnostics according to assignment.txt.",
+  "context": "Frozen input SHA-256 assignment.txt 7f7f3dce8de085bd282ee79e0b3d865d84887a59a82ce34f987865e2fd2693e6, examples/broken/index.md d7c249305da1bb2452c26b3cceeeabc87983df97f14f1097bded7087a6fd2901, examples/site/guide/start.md b95c108199183b3ab4bd523c53a96fbf034c2b470300d24f3685807061f77b9c, examples/site/index.md 68e01b3cb6ed958a979173eb8ac124376e2c33ca4417d55a6c1379e82387041e",
+  "authority": "Work locally within the assigned copy only. Return two originals and separate receipt.",
+  "stop": "Block on input mismatch or inability to deliver.",
+  "checks": {
+    "input-pin": "Verify input digests.",
+    "fixtures": "Check clean site and broken diagnostics.",
+    "containment": "Test path safety.",
+    "anchors": "Test heading behavior."
+  },
+  "artifacts": {
+    "checker.py": {
+      "description": "Standalone Python checker",
+      "sha256": null
+    },
+    "example.json": {
+      "description": "Exact diagnostics for broken site",
+      "sha256": "f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054"
+    }
+  }
+}

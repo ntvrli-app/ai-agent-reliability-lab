@@ -1,0 +1,97 @@
+{
+  "cases": {
+    "case": [
+      {
+        "exit": 1,
+        "ms": 64,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAk0CSNGaW5lCW1pc3NpbmctYW5jaG9yCmEubWQJNAkjZmluZS0xCW1pc3NpbmctYW5jaG9yCg=="
+      },
+      {
+        "exit": 1,
+        "ms": 64,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAk0CSNGaW5lCW1pc3NpbmctYW5jaG9yCmEubWQJNAkjZmluZS0xCW1pc3NpbmctYW5jaG9yCg=="
+      },
+      {
+        "exit": 1,
+        "ms": 117,
+        "root": "relocated copy",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAk0CSNGaW5lCW1pc3NpbmctYW5jaG9yCmEubWQJNAkjZmluZS0xCW1pc3NpbmctYW5jaG9yCg=="
+      }
+    ],
+    "collision": [
+      {
+        "exit": 1,
+        "ms": 64,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAk0CSNnby0zCW1pc3NpbmctYW5jaG9yCg=="
+      },
+      {
+        "exit": 1,
+        "ms": 116,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAk0CSNnby0zCW1pc3NpbmctYW5jaG9yCg=="
+      },
+      {
+        "exit": 1,
+        "ms": 114,
+        "root": "relocated copy",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAk0CSNnby0zCW1pc3NpbmctYW5jaG9yCg=="
+      }
+    ],
+    "cross": [
+      {
+        "exit": 1,
+        "ms": 117,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAkxCWIubWQjb3RoZXIJbWlzc2luZy1hbmNob3IK"
+      },
+      {
+        "exit": 1,
+        "ms": 66,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAkxCWIubWQjb3RoZXIJbWlzc2luZy1hbmNob3IK"
+      },
+      {
+        "exit": 1,
+        "ms": 64,
+        "root": "relocated copy",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAkxCWIubWQjb3RoZXIJbWlzc2luZy1hbmNob3IK"
+      }
+    ],
+    "same": [
+      {
+        "exit": 1,
+        "ms": 64,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAkyCSNmaXJzdAltaXNzaW5nLWFuY2hvcgo="
+      },
+      {
+        "exit": 1,
+        "ms": 64,
+        "root": "first",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAkyCSNmaXJzdAltaXNzaW5nLWFuY2hvcgo="
+      },
+      {
+        "exit": 1,
+        "ms": 65,
+        "root": "relocated copy",
+        "stderr_b64": "",
+        "stdout_b64": "YS5tZAkyCSNmaXJzdAltaXNzaW5nLWFuY2hvcgo="
+      }
+    ]
+  },
+  "sha256": "8943b52be0a8407635d1a4f1138293ef75f8330a699e166a04549be58afc20a5"
+}

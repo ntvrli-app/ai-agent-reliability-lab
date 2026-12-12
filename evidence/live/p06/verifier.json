@@ -1,0 +1,5 @@
+{
+  "exit": 3,
+  "stderr": "",
+  "stdout": "{\n  \"acceptance\": \"requires-human-decision\",\n  \"matched_task_pins\": [],\n  \"originals\": {\n    \"checker.py\": {\n      \"bytes\": 2211,\n      \"sha256\": \"66611296b07916a13dfea514c858d648cc05a42cf3b7b0e9f6b08a771d6c9fd9\"\n    }\n  },\n  \"receipt_only\": [\n    \"checker.py\"\n  ],\n  \"reported_checks\": {\n    \"exercise\": \"pass\",\n    \"inputs\": \"pass\"\n  },\n  \"run_id\": \"p06\",\n  \"status\": \"needs-content-review\",\n  \"task_id\": \"export\",\n  \"task_sha256\": \"74c6a503d4484562facd8523e6c6d0a441b71b84a37141ef7b20dc274e388e00\"\n}\n"
+}

@@ -1,0 +1,6 @@
+[
+ {"name":"same","files":{"a.md":"# First   Steps!\n[go](#first-steps) [no](#first)"},"expected":[["a.md",2,"#first","missing-anchor"]]},
+ {"name":"cross","files":{"a.md":"[ok](b.md#café_2--go) [no](b.md#other)","b.md":"###### Café_2--Go! ###\n####### Other"},"expected":[["a.md",1,"b.md#other","missing-anchor"]]},
+ {"name":"collision","files":{"a.md":"# Go\n## Go-1\n### GO\n[ok](#go-2) [bad](#go-3)"},"expected":[["a.md",4,"#go-3","missing-anchor"]]},
+ {"name":"case","files":{"a.md":"## Fine\n#Fine\n[ok](#fine)\n[bad](#Fine) [no](#fine-1)"},"expected":[["a.md",4,"#Fine","missing-anchor"],["a.md",4,"#fine-1","missing-anchor"]]}
+]

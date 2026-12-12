@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "checker.py": {
+      "description": "Updated standalone checker.",
+      "sha256": null
+    }
+  },
+  "authority": "Work locally only in the assigned directory. Return originals and receipt.",
+  "checks": {
+    "exercise": "Run the checks in the assignment.",
+    "inputs": "Verify both digests."
+  },
+  "context": "SHA-256 of starter.py c3787f6e7049204a7a404462a87019d265be2cf45db77ed895a9a394acaed5f8 and assignment.txt c34442ce5ff89abc19ce56bc60bbf7087c972cc64095b8622e76b392439afb60",
+  "id": "links",
+  "objective": "Complete the supplied checker assignment as written.",
+  "schema": "aet.task/v1",
+  "stop": "Report blocked on mismatched inputs or inability to complete."
+}

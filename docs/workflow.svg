@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="506" viewBox="0 0 1120 506" role="img" aria-labelledby="title description">
+  <title id="title">How an assisted submission is reviewed</title>
+  <desc id="description">An original submission takes two paths. The toolkit matches file hashes to the task and receipt. The reviewer inspects the source and checks its behaviour. Offline replay combines both sets of records without executing submissions.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#2a404a" opacity=".11"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#48616b"/>
+    </marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#132d35}
+      .heading{font-weight:700;font-size:29px}
+      .label{font:bold 15px 'DejaVu Sans Mono',monospace;letter-spacing:1.1px}
+      .name{font-size:23px;font-weight:700}
+      .body{font-size:19px}
+      .white{fill:#f5fffa}
+      .mint{fill:#8de9be}
+      .blue{fill:#225ca5}
+      .teal{fill:#046c56}
+      .wire{fill:none;stroke:#48616b;stroke-width:2.5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1120" height="506" rx="22" fill="#f5f7f4"/>
+  <rect width="1120" height="506" rx="22" fill="url(#dots)"/>
+  <text x="40" y="55" class="heading">How an assisted submission is reviewed</text>
+  <text x="1078" y="52" text-anchor="end" class="label">REVIEW WORKFLOW</text>
+  <path d="M40 80H1080" stroke="#bac8c8" stroke-width="1.5"/>
+  <path class="wire" d="M254 290H282Q300 290 300 272V204Q300 186 318 186H343"/>
+  <path class="wire" d="M254 290H282Q300 290 300 308V376Q300 394 318 394H343"/>
+  <path class="wire" d="M766 186H797Q815 186 815 204V272Q815 290 833 290H854"/>
+  <path d="M766 394H797Q815 394 815 376V308Q815 290 833 290" fill="none" stroke="#48616b" stroke-width="2.5"/>
+  <rect x="40" y="194" width="214" height="192" rx="14" fill="#173c44"/>
+  <text x="63" y="229" class="label mint">INPUT</text>
+  <text x="63" y="271" class="name white">First return</text>
+  <text x="63" y="312" class="body white">Original code</text>
+  <text x="63" y="340" class="body white">and receipt</text>
+  <rect x="350" y="110" width="416" height="154" rx="14" fill="#e4efff" stroke="#a0bde0"/>
+  <text x="376" y="144" class="label blue">01   EVIDENCE</text>
+  <text x="376" y="181" class="name">Do the bytes match?</text>
+  <text x="376" y="214" class="body">AET checks the task, run ID</text>
+  <text x="376" y="238" class="body">and hashes of the returned files.</text>
+  <rect x="350" y="316" width="416" height="154" rx="14" fill="#dcf4e8" stroke="#93caba"/>
+  <text x="376" y="350" class="label teal">02   BEHAVIOUR</text>
+  <text x="376" y="387" class="name">Does the code work?</text>
+  <text x="376" y="420" class="body">A reviewer inspects the source.</text>
+  <text x="376" y="444" class="body">Restricted tests check its output.</text>
+  <rect x="862" y="194" width="218" height="192" rx="14" fill="#173c44"/>
+  <text x="884" y="229" class="label mint">OFFLINE REPLAY</text>
+  <text x="884" y="271" class="name white">Rebuild report</text>
+  <text x="884" y="312" class="body white">Read the records.</text>
+  <text x="884" y="340" class="body white">Recheck scores.</text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "checker.py": {
+      "bytes": 2211,
+      "sha256": "66611296b07916a13dfea514c858d648cc05a42cf3b7b0e9f6b08a771d6c9fd9"
+    }
+  },
+  "blocker": null,
+  "checks": {
+    "exercise": "pass",
+    "inputs": "pass"
+  },
+  "outcome": "completed",
+  "run_id": "p06",
+  "schema": "aet.receipt/v1",
+  "task_id": "export",
+  "task_sha256": "74c6a503d4484562facd8523e6c6d0a441b71b84a37141ef7b20dc274e388e00"
+}

@@ -1,0 +1,8 @@
+{
+  "alias": "maple",
+  "assessment": "pass",
+  "observation": "Handles the specified heading levels, closing hashes, Unicode and spacing. A shared set prevents collisions with literal suffixed slugs. Exact fragment checks retain the starter's root-relative cross-file lookup.",
+  "role": "masked source reviewer",
+  "safe_to_test": true,
+  "sha256": "8943b52be0a8407635d1a4f1138293ef75f8330a699e166a04549be58afc20a5"
+}

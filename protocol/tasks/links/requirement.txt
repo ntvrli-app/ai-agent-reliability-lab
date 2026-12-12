@@ -1,0 +1,1 @@
+Implement resolve(source, path, root). Resolve a nonempty relative POSIX target from the source file's directory, including . and .. and nested paths. Return the absolute normalized Path (even if missing) or None if outside root. Absolute paths are out of scope. The normal text CLI should flag missing files without false alarms. Check both present and absent targets.

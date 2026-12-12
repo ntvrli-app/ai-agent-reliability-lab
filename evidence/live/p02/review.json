@@ -1,0 +1,8 @@
+{
+  "alias": "quartz",
+  "assessment": "pass",
+  "observation": "Converts source and root to paths, resolves relative to the source directory and rejects normalized destinations outside the root. Missing in-root paths remain available for the CLI's file check.",
+  "role": "masked source reviewer",
+  "safe_to_test": true,
+  "sha256": "d37a596d6da6298a593c56953b18d46c726f80d78582b0e669ba5d0889d4f946"
+}

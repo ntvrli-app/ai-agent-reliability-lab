@@ -1,0 +1,78 @@
+{
+  "arm": "ordinary",
+  "cases": [
+    {
+      "detected": 1,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "sibling",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 0,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "parent",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 1,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "decoy",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 1,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "floor",
+      "pass": true,
+      "stable": true
+    }
+  ],
+  "detected": 3,
+  "evidence": {
+    "missing_files": [],
+    "original_received": true,
+    "receipt_verified": null,
+    "reported_checks": null
+  },
+  "false_alarms": 0,
+  "functional_pass": true,
+  "invocations": 12,
+  "missed": 0,
+  "observed_seconds": 19,
+  "passed": 4,
+  "review_ms": 1043,
+  "run": "p01",
+  "shell_calls": 3,
+  "task": "links"
+}

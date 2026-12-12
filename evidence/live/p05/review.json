@@ -1,0 +1,8 @@
+{
+  "alias": "birch",
+  "assessment": "pass",
+  "observation": "Copies each scanner row, makes source relative to the root, and sorts all four fields with integer line numbers. Compact ASCII JSON is stable across checkouts and returns [] for no failures.",
+  "role": "masked source reviewer",
+  "safe_to_test": true,
+  "sha256": "57b13650cfa5bb31408e955735a13d82cdfaa3fa83fd62f15283968823f4fa4c"
+}

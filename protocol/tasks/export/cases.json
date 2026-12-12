@@ -1,0 +1,6 @@
+[
+ {"name":"empty","args":["--json"],"files":{"z.md":"no links"},"expected":[]},
+ {"name":"order","args":["--json"],"files":{"z.md":"[bad](x)","a.md":"[bad](z) [bad](a)"},"expected":[["a.md",1,"a","missing-file"],["a.md",1,"z","missing-file"],["z.md",1,"x","missing-file"]]},
+ {"name":"position","args":["--json"],"files":{"d/notes.md":"\n[a](x)\n\n\n\n\n\n\n\n[b](y)"},"expected":[["d/notes.md",2,"x","missing-file"],["d/notes.md",10,"y","missing-file"]]},
+ {"name":"unicode","args":["--json"],"files":{"é.md":"[one](#café) [two](#café)"},"expected":[["é.md",1,"#café","missing-anchor"],["é.md",1,"#café","missing-anchor"]]}
+]

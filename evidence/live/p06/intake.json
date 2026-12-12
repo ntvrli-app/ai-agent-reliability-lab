@@ -1,0 +1,21 @@
+{
+  "active_seconds": null,
+  "arm": "aet",
+  "input_sha256": {
+    "assignment.txt": "51dbb9e9ffff8db8c408f061fcacec0c23fb2a0008de1ddfbd3accfe1d225b27",
+    "starter.py": "c3787f6e7049204a7a404462a87019d265be2cf45db77ed895a9a394acaed5f8",
+    "task.json": "74c6a503d4484562facd8523e6c6d0a441b71b84a37141ef7b20dc274e388e00"
+  },
+  "kind": "live",
+  "missing_files": [],
+  "queue_seconds": null,
+  "return_sha256": {
+    "finished.txt": "95504db9b7b408f411838cec413fec1be73f7c553b8c10b53f531b450b73ccb6",
+    "originals/checker.py": "66611296b07916a13dfea514c858d648cc05a42cf3b7b0e9f6b08a771d6c9fd9",
+    "receipt.json": "aa63e40bf3ab61b623093188b8c74b8b90942c5bd1650b9b934eba7163c10b38",
+    "started.txt": "2366b94fed1617b9f8875f0aedc6751a99fabb736a7915042028efa706d57d04"
+  },
+  "run": "p06",
+  "shell_calls_reported": 4,
+  "task": "export"
+}

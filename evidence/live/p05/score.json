@@ -1,0 +1,78 @@
+{
+  "arm": "ordinary",
+  "cases": [
+    {
+      "detected": 0,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "empty",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 3,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "order",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 2,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "position",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 2,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "unicode",
+      "pass": true,
+      "stable": true
+    }
+  ],
+  "detected": 7,
+  "evidence": {
+    "missing_files": [],
+    "original_received": true,
+    "receipt_verified": null,
+    "reported_checks": null
+  },
+  "false_alarms": 0,
+  "functional_pass": true,
+  "invocations": 12,
+  "missed": 0,
+  "observed_seconds": 23,
+  "passed": 4,
+  "review_ms": 772,
+  "run": "p05",
+  "shell_calls": 3,
+  "task": "export"
+}

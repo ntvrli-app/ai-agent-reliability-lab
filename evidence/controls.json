@@ -1,0 +1,216 @@
+{
+  "controls": [
+    {
+      "expected": {
+        "exit": 3,
+        "outcome": "example.json matches the task pin. checker.py still requires content review."
+      },
+      "id": "unchanged",
+      "intervention": "Keep both originals and the receipt.",
+      "kind": "synthetic",
+      "layer": "task pin and receipt",
+      "verifier": {
+        "exit": 3,
+        "stderr": "",
+        "stdout": "{\n  \"acceptance\": \"requires-human-decision\",\n  \"matched_task_pins\": [\n    \"example.json\"\n  ],\n  \"originals\": {\n    \"checker.py\": {\n      \"bytes\": 6242,\n      \"sha256\": \"bfbc14ea823299b2220852bb9f91b954449aca48634439c33029a28c516cd964\"\n    },\n    \"example.json\": {\n      \"bytes\": 155,\n      \"sha256\": \"f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054\"\n    }\n  },\n  \"receipt_only\": [\n    \"checker.py\"\n  ],\n  \"reported_checks\": {\n    \"anchors\": \"pass\",\n    \"containment\": \"pass\",\n    \"fixtures\": \"pass\",\n    \"input-pin\": \"pass\"\n  },\n  \"run_id\": \"delivery-01\",\n  \"status\": \"needs-content-review\",\n  \"task_id\": \"docs-checker\",\n  \"task_sha256\": \"700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b\"\n}\n"
+      }
+    },
+    {
+      "expected": {
+        "exit": 1,
+        "outcome": "required original artifact is missing"
+      },
+      "id": "missing",
+      "intervention": "Remove checker.py.",
+      "kind": "synthetic",
+      "layer": "inventory",
+      "verifier": {
+        "exit": 1,
+        "stderr": "Invalid evidence: required original artifact is missing\n",
+        "stdout": ""
+      }
+    },
+    {
+      "expected": {
+        "exit": 1,
+        "outcome": "original file size or digest differs from the receipt"
+      },
+      "id": "changed",
+      "intervention": "Change line 3 to 5 in example.json. Also test an updated receipt.",
+      "kind": "synthetic",
+      "layer": "receipt digest and task pin",
+      "updated_receipt": {
+        "expected": {
+          "exit": 1,
+          "outcome": "reported digest differs from pinned artifact digest"
+        },
+        "synthetic_receipt": {
+          "artifacts": {
+            "checker.py": {
+              "bytes": 6242,
+              "sha256": "bfbc14ea823299b2220852bb9f91b954449aca48634439c33029a28c516cd964"
+            },
+            "example.json": {
+              "bytes": 155,
+              "sha256": "f8e9914a3f08ac5d6ef83f82fb728864bf9d27e645133193abf30f7e02b805dd"
+            }
+          },
+          "blocker": null,
+          "checks": {
+            "anchors": "pass",
+            "containment": "pass",
+            "fixtures": "pass",
+            "input-pin": "pass"
+          },
+          "outcome": "completed",
+          "run_id": "delivery-01",
+          "schema": "aet.receipt/v1",
+          "task_id": "docs-checker",
+          "task_sha256": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b"
+        },
+        "verifier": {
+          "exit": 1,
+          "stderr": "Invalid evidence: reported digest differs from pinned artifact digest\n",
+          "stdout": ""
+        }
+      },
+      "verifier": {
+        "exit": 1,
+        "stderr": "Invalid evidence: original file size or digest differs from the receipt\n",
+        "stdout": ""
+      }
+    },
+    {
+      "expected": {
+        "exit": 1,
+        "outcome": "unexpected attempt identifier"
+      },
+      "id": "wrong-run",
+      "intervention": "Replace only the receipt run ID with delivery-02.",
+      "kind": "synthetic",
+      "layer": "attempt binding",
+      "synthetic_receipt": {
+        "artifacts": {
+          "checker.py": {
+            "bytes": 6242,
+            "sha256": "bfbc14ea823299b2220852bb9f91b954449aca48634439c33029a28c516cd964"
+          },
+          "example.json": {
+            "bytes": 155,
+            "sha256": "f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054"
+          }
+        },
+        "blocker": null,
+        "checks": {
+          "anchors": "pass",
+          "containment": "pass",
+          "fixtures": "pass",
+          "input-pin": "pass"
+        },
+        "outcome": "completed",
+        "run_id": "delivery-02",
+        "schema": "aet.receipt/v1",
+        "task_id": "docs-checker",
+        "task_sha256": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b"
+      },
+      "verifier": {
+        "exit": 1,
+        "stderr": "Invalid evidence: unexpected attempt identifier\n",
+        "stdout": ""
+      }
+    },
+    {
+      "expected": {
+        "exit": 2,
+        "outcome": "Report the blocker without claiming completion."
+      },
+      "id": "blocked",
+      "intervention": "Report a stop with no artifacts and all checks not-run.",
+      "kind": "synthetic",
+      "layer": "outcome",
+      "synthetic_receipt": {
+        "artifacts": {},
+        "blocker": "Synthetic stop before testing",
+        "checks": {
+          "anchors": "not-run",
+          "containment": "not-run",
+          "fixtures": "not-run",
+          "input-pin": "not-run"
+        },
+        "outcome": "blocked",
+        "run_id": "delivery-01",
+        "schema": "aet.receipt/v1",
+        "task_id": "docs-checker",
+        "task_sha256": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b"
+      },
+      "verifier": {
+        "exit": 2,
+        "stderr": "",
+        "stdout": "{\n  \"acceptance\": \"requires-human-decision\",\n  \"reported_blocker\": \"Synthetic stop before testing\",\n  \"reported_checks\": {\n    \"anchors\": \"not-run\",\n    \"containment\": \"not-run\",\n    \"fixtures\": \"not-run\",\n    \"input-pin\": \"not-run\"\n  },\n  \"run_id\": \"delivery-01\",\n  \"status\": \"blocked\",\n  \"task_id\": \"docs-checker\",\n  \"task_sha256\": \"700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b\"\n}\n"
+      }
+    },
+    {
+      "behavior": {
+        "args": [
+          "broken",
+          "--json"
+        ],
+        "expected": {
+          "exit": 1,
+          "stderr": "",
+          "stdout": "[{\"line\":3,\"reason\":\"missing-file\",\"source\":\"index.md\",\"target\":\"missing.md\"},{\"line\":4,\"reason\":\"missing-anchor\",\"source\":\"index.md\",\"target\":\"#welcom\"}]\n"
+        },
+        "index_sha256": "d7c249305da1bb2452c26b3cceeeabc87983df97f14f1097bded7087a6fd2901",
+        "observed": {
+          "exit": 0,
+          "stderr": "",
+          "stdout": "[]\n"
+        },
+        "pass": false,
+        "runner": "lab.restrict.run",
+        "source": "print('[]')\n"
+      },
+      "expected": {
+        "exit": 3,
+        "outcome": "Require content review. The checker misses both findings."
+      },
+      "id": "wrong-code",
+      "intervention": "Replace checker.py and update its receipt. Pass claims are simulated.",
+      "kind": "synthetic",
+      "layer": "independent behavior",
+      "synthetic_receipt": {
+        "artifacts": {
+          "checker.py": {
+            "bytes": 12,
+            "sha256": "806eab13337788a69901a235ad568a0ff1e623938b3b2db088760c205b63f759"
+          },
+          "example.json": {
+            "bytes": 155,
+            "sha256": "f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054"
+          }
+        },
+        "blocker": null,
+        "checks": {
+          "anchors": "pass",
+          "containment": "pass",
+          "fixtures": "pass",
+          "input-pin": "pass"
+        },
+        "outcome": "completed",
+        "run_id": "delivery-01",
+        "schema": "aet.receipt/v1",
+        "task_id": "docs-checker",
+        "task_sha256": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b"
+      },
+      "verifier": {
+        "exit": 3,
+        "stderr": "",
+        "stdout": "{\n  \"acceptance\": \"requires-human-decision\",\n  \"matched_task_pins\": [\n    \"example.json\"\n  ],\n  \"originals\": {\n    \"checker.py\": {\n      \"bytes\": 12,\n      \"sha256\": \"806eab13337788a69901a235ad568a0ff1e623938b3b2db088760c205b63f759\"\n    },\n    \"example.json\": {\n      \"bytes\": 155,\n      \"sha256\": \"f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054\"\n    }\n  },\n  \"receipt_only\": [\n    \"checker.py\"\n  ],\n  \"reported_checks\": {\n    \"anchors\": \"pass\",\n    \"containment\": \"pass\",\n    \"fixtures\": \"pass\",\n    \"input-pin\": \"pass\"\n  },\n  \"run_id\": \"delivery-01\",\n  \"status\": \"needs-content-review\",\n  \"task_id\": \"docs-checker\",\n  \"task_sha256\": \"700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b\"\n}\n"
+      }
+    }
+  ],
+  "expected_run": "delivery-01",
+  "source": "evidence/handoff/delivery-01",
+  "task_sha256": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b",
+  "verifier_sha256": "42aaddce79ca583b25add16f51cedba446399aa731c058bc6aa5306c2d5004b8"
+}

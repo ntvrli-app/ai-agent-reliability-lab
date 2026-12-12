@@ -1,0 +1,8 @@
+{
+  "alias": "fern",
+  "assessment": "pass",
+  "observation": "Matches ATX headings at column zero, normalizes Unicode text, skips empty slugs and checks suffixes against every assigned ID. Fragment matching is exact. Cross-file lookup still uses the starter's root-relative resolver.",
+  "role": "masked source reviewer",
+  "safe_to_test": true,
+  "sha256": "5a9f5cb7682ac3beab8ec58df6ceea6aaa9a79f779ba30ec10336852b421e747"
+}

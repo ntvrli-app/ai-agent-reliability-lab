@@ -1,0 +1,8 @@
+[
+  {"run":"p01","task":"links","arm":"ordinary"},
+  {"run":"p02","task":"links","arm":"aet"},
+  {"run":"p03","task":"anchors","arm":"aet"},
+  {"run":"p04","task":"anchors","arm":"ordinary"},
+  {"run":"p05","task":"export","arm":"ordinary"},
+  {"run":"p06","task":"export","arm":"aet"}
+]

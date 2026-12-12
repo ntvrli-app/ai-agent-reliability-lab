@@ -1,0 +1,8 @@
+{
+  "alias": "cedar",
+  "assessment": "pass",
+  "observation": "Resolves from the source directory, normalizes even missing targets and checks containment against the resolved root. Expects Path inputs as supplied by the scanner. The CLI checks file existence separately.",
+  "role": "masked source reviewer",
+  "safe_to_test": true,
+  "sha256": "80f4eae079aaedd3b88cbc85c1c0d0cb5e7b92cfe21bf31eb8facd10d6ca4d1a"
+}

@@ -1,0 +1,29 @@
+{
+  "acceptance": "requires-human-decision",
+  "matched_task_pins": [
+    "example.json"
+  ],
+  "originals": {
+    "checker.py": {
+      "bytes": 6242,
+      "sha256": "bfbc14ea823299b2220852bb9f91b954449aca48634439c33029a28c516cd964"
+    },
+    "example.json": {
+      "bytes": 155,
+      "sha256": "f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054"
+    }
+  },
+  "receipt_only": [
+    "checker.py"
+  ],
+  "reported_checks": {
+    "anchors": "pass",
+    "containment": "pass",
+    "fixtures": "pass",
+    "input-pin": "pass"
+  },
+  "run_id": "delivery-01",
+  "status": "needs-content-review",
+  "task_id": "docs-checker",
+  "task_sha256": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b"
+}

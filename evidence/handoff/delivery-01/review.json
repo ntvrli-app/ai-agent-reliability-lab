@@ -1,0 +1,93 @@
+{
+  "role": "independent handoff reviewer",
+  "input_commit": "26a394d3b91a3073e0af78663bcde8725af5d159",
+  "remote_commit": "5eb15d0aeda09f76246775d1b135627839a2b651",
+  "revision_note": "The reviewer checked input_commit locally as a staging reference. The coordinator supplied remote_commit and verified the same submitted tree.",
+  "originals_tree": "0ce64c181f46834c71f751c9d155e0b7344487d2",
+  "originals_path": "evidence/handoff/delivery-01/originals",
+  "run_id": "delivery-01",
+  "task_sha256": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b",
+  "inputs": {
+    "evidence/handoff/delivery-01/assignment.txt": "7f7f3dce8de085bd282ee79e0b3d865d84887a59a82ce34f987865e2fd2693e6",
+    "examples/broken/index.md": "d7c249305da1bb2452c26b3cceeeabc87983df97f14f1097bded7087a6fd2901",
+    "examples/site/guide/start.md": "b95c108199183b3ab4bd523c53a96fbf034c2b470300d24f3685807061f77b9c",
+    "examples/site/index.md": "68e01b3cb6ed958a979173eb8ac124376e2c33ca4417d55a6c1379e82387041e",
+    "evidence/handoff/delivery-01/task.json": "700130f5f68986f74e99f5e072df8dd705d195b489442748bfca49a81c46de7b",
+    "evidence/handoff/delivery-01/pin.json": "e79ec230affea8b6a277d639dc38ec5a5b1c2d27e5d244ab2fa60c29cf068dd6",
+    "evidence/handoff/delivery-01/expected-run.txt": "751475ff7553dd2e82de0d1048264c92b222c152e5a067c66e28239d9e67b412",
+    "evidence/handoff/delivery-01/receipt.json": "7d0cba3682e79e77255ccf33541881f37392e1d355ebfb8060646707a1a6c3f1",
+    "vendor/aet.pyz": "42aaddce79ca583b25add16f51cedba446399aa731c058bc6aa5306c2d5004b8",
+    "evidence/handoff/delivery-01/originals/checker.py": "bfbc14ea823299b2220852bb9f91b954449aca48634439c33029a28c516cd964",
+    "evidence/handoff/delivery-01/originals/example.json": "f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054"
+  },
+  "input_check": "Compared all listed physical files to Git blobs at input_commit. The assignment and all three fixture digests match the frozen task context. The supplied task digest and expected run agree with the pin, attempt record and receipt.",
+  "aet": {
+    "exit_code": 3,
+    "status": "needs-content-review",
+    "acceptance": "requires-human-decision",
+    "matched_task_pins": [
+      "example.json"
+    ],
+    "receipt_only": [
+      "checker.py"
+    ],
+    "producer_reported_checks": {
+      "anchors": "pass",
+      "containment": "pass",
+      "fixtures": "pass",
+      "input-pin": "pass"
+    },
+    "observation": "Independent verification with --pin and --run reproduced verifier.json. The checker digest agrees with the receipt. Its behavior required separate review."
+  },
+  "source_review": "Inspected both originals before executing the checker. Standard library only. Source enumeration skips symlinks. Component checks use lstat before opening regular files. No network, filesystem modification or subprocess logic was present.",
+  "execution": "lab.restrict.run with --json only, read-only disposable sites, fresh expected outputs and explicit exit checks.",
+  "runner_sha256": "f823439dd24608b0d1da8909118bfce17b702657ac1b5107bd78c4bed51fefeb",
+  "independent_tests": [
+    {
+      "case": "site",
+      "exit_code": 0,
+      "stdout_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "outcome": "pass",
+      "observation": "Supplied clean site returned an empty list and a single LF."
+    },
+    {
+      "case": "broken",
+      "exit_code": 1,
+      "stdout_sha256": "f9b390e7fd7401daca7d86bb6932aca70675ac7bd9ed254bebdd19b75a399054",
+      "outcome": "pass",
+      "observation": "Both diagnostics matched the expected lines, reasons and targets. The output matched example.json byte for byte."
+    },
+    {
+      "case": "paths",
+      "exit_code": 1,
+      "stdout_sha256": "cbc8f3728893d08ef1fe07045639da5436f2ee5372556960e1370f08515e5774",
+      "outcome": "pass",
+      "observation": "Seven unsafe paths covered escapes, encoded traversal, a missing intermediate component, final and intermediate symlinks, a dangling link and a link before '..'. Directory and FIFO targets gave missing-file. A double-escaped literal directory worked. No FIFO read blocked and no diagnostics came from .git or symlink sources."
+    },
+    {
+      "case": "headings",
+      "exit_code": 1,
+      "stdout_sha256": "f9282503ce84ab560d54bbc03824323b6731879e8b2a931ca1763a9eb053902b",
+      "outcome": "pass",
+      "observation": "Six incorrect fragments failed. ATX levels 1–6, Unicode, punctuation, whitespace, duplicate ID collisions, exact case and both fence styles matched expectations. Short and mismatched closers kept hidden content out."
+    },
+    {
+      "case": "urls",
+      "exit_code": 1,
+      "stdout_sha256": "c036939a80ea23000bdf99445926fd387a70f0651c30b64f4eb5d7eb5f6274a2",
+      "outcome": "pass",
+      "observation": "Five findings retained source, line and link order with exact raw destinations. Encoded delimiters, non-Markdown targets, queries, external schemes, protocol-relative links and compact ASCII JSON matched expectations."
+    },
+    {
+      "case": "read",
+      "exit_code": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outcome": "pass",
+      "observation": "Invalid UTF-8 yielded exit 2, no stdout and a decode error on stderr."
+    }
+  ],
+  "limitations": "The static-root assumption comes from the assignment. Text output, repeated --exclude and usage handling were inspected in source only.",
+  "material_findings": [],
+  "decision": "pass",
+  "scope": "Reviewer recommendation for this originals tree. Final acceptance remains with the owner."
+}

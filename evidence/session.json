@@ -1,0 +1,14 @@
+{
+  "kind": "live",
+  "frozen_protocol_commit": "3b24938d4803a6075856b90e9edf9309c5aebb7f",
+  "protocol_tree": "d8e33d2b858d57d9e006b6ba891bd2322058d91d",
+  "first_returns_commit": "d673d4ef3472cc85177a4b15c438918dcddbec35",
+  "product_freeze_commit": "261d7a9b1358e48bbd72732a5a47e855b62bbdc4",
+  "producer_context": "Six new subagents with fork_turns=none, default inherited model and reasoning, no overrides. Exact backend model and effort identifiers unavailable.",
+  "producer_tools": "Same environment and local shell access by instruction. Each had a distinct working directory. Shared host, no OS boundary between producers. No shared history, solutions, hidden cases or other returns supplied.",
+  "dispatch_template": "Your sole working copy is {copy}. Work only there. First shell call: cd there, date -u +%FT%TZ > started.txt, read assignment.txt and starter.py and any supplied handoff.txt and task.json. Complete the assignment within 8 shell calls total, no delegation, git or network. No other inputs or other workspace paths. End with date -u +%FT%TZ > finished.txt. Return completion status and shell call count.",
+  "dispatch_order": ["p01", "p02", "p03", "p04", "p05", "p06"],
+  "deviations": ["Concurrent assignments overlapped. Final dispatch waited for an available slot. Queue time and active work cannot be isolated.", "Review coordinator knew conditions. Separate source reviewer received only alias, code, requirement and starter. Test evaluation was automatic."],
+  "review": "Masked source review then fixed assertions, three executions per case, no retries. Timestamps UTC, self-recorded with second precision. Review wall times truncated to milliseconds per invocation.",
+  "environment": "Linux x86_64, coordinator Python 3.12.16, restricted Python 3.13.5. No paid APIs, billable runners or hosted execution jobs requested."
+}

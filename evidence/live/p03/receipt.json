@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "checker.py": {
+      "bytes": 2434,
+      "sha256": "5a9f5cb7682ac3beab8ec58df6ceea6aaa9a79f779ba30ec10336852b421e747"
+    }
+  },
+  "blocker": null,
+  "checks": {
+    "exercise": "pass",
+    "inputs": "pass"
+  },
+  "outcome": "completed",
+  "run_id": "p03",
+  "schema": "aet.receipt/v1",
+  "task_id": "anchors",
+  "task_sha256": "283575fa0450d164c1ec38762476932b566fc24cfae50e90ce3289d943b8702c"
+}

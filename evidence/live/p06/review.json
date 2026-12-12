@@ -1,0 +1,8 @@
+{
+  "alias": "dune",
+  "assessment": "pass",
+  "observation": "Preserves all scanner rows and types while replacing the source with a relative POSIX path. Uses the required four-field ordering and compact ASCII encoding with no trailing newline. Empty results serialize to [].",
+  "role": "masked source reviewer",
+  "safe_to_test": true,
+  "sha256": "66611296b07916a13dfea514c858d648cc05a42cf3b7b0e9f6b08a771d6c9fd9"
+}

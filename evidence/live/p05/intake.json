@@ -1,0 +1,19 @@
+{
+  "active_seconds": null,
+  "arm": "ordinary",
+  "input_sha256": {
+    "assignment.txt": "51dbb9e9ffff8db8c408f061fcacec0c23fb2a0008de1ddfbd3accfe1d225b27",
+    "starter.py": "c3787f6e7049204a7a404462a87019d265be2cf45db77ed895a9a394acaed5f8"
+  },
+  "kind": "live",
+  "missing_files": [],
+  "queue_seconds": null,
+  "return_sha256": {
+    "finished.txt": "e98ad6ed5b1552852a0ce7d4cdc221c2d5910f9bea34d0aba146c4db9dfb7291",
+    "originals/checker.py": "57b13650cfa5bb31408e955735a13d82cdfaa3fa83fd62f15283968823f4fa4c",
+    "started.txt": "811f2d82a6304dea0676663a095757ea2ccf5681734f40e9e85b6f2fd57de461"
+  },
+  "run": "p05",
+  "shell_calls_reported": 3,
+  "task": "export"
+}

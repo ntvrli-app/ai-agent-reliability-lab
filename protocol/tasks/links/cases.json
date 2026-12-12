@@ -1,0 +1,6 @@
+[
+ {"name":"sibling","files":{"a/b/start.md":"[ok](./read.md)\n[no](absent.md)\n","a/b/read.md":"Hello"},"expected":[["a/b/start.md",2,"absent.md","missing-file"]]},
+ {"name":"parent","files":{"d/e/n.md":"[up](../../home.md) [pic](../img/icon.svg)","home.md":"# Home","d/img/icon.svg":"ok"},"expected":[]},
+ {"name":"decoy","files":{"top.md":"dummy","a/b.md":"[missing](top.md)\n[ok](../top.md)"},"expected":[["a/b.md",1,"top.md","missing-file"]]},
+ {"name":"floor","files":{"start.md":"[outside](../escape.md) [file](d/./file.md)","d/file.md":"ok"},"expected":[["start.md",1,"../escape.md","missing-file"]]}
+]

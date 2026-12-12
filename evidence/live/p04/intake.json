@@ -1,0 +1,19 @@
+{
+  "active_seconds": null,
+  "arm": "ordinary",
+  "input_sha256": {
+    "assignment.txt": "79019058fbb9477b433a9dea18ba142877341fa159b5460b26b2cea7471fe7b9",
+    "starter.py": "c3787f6e7049204a7a404462a87019d265be2cf45db77ed895a9a394acaed5f8"
+  },
+  "kind": "live",
+  "missing_files": [],
+  "queue_seconds": null,
+  "return_sha256": {
+    "finished.txt": "a20cedbf24fc7fc0a28441b03c6ff948a0c44ed356fb0ff156cc843800e496ed",
+    "originals/checker.py": "8943b52be0a8407635d1a4f1138293ef75f8330a699e166a04549be58afc20a5",
+    "started.txt": "bd5747e1435002185122ed65ba0de641e0eaa9516b54986312411b799b7e5411"
+  },
+  "run": "p04",
+  "shell_calls_reported": 3,
+  "task": "anchors"
+}

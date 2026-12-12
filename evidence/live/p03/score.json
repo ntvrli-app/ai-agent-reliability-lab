@@ -1,0 +1,81 @@
+{
+  "arm": "aet",
+  "cases": [
+    {
+      "detected": 1,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "same",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 1,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "cross",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 1,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "collision",
+      "pass": true,
+      "stable": true
+    },
+    {
+      "detected": 2,
+      "exact": [
+        true,
+        true,
+        true
+      ],
+      "false_alarms": 0,
+      "malformed": false,
+      "missed": 0,
+      "name": "case",
+      "pass": true,
+      "stable": true
+    }
+  ],
+  "detected": 5,
+  "evidence": {
+    "missing_files": [],
+    "original_received": true,
+    "receipt_verified": true,
+    "reported_checks": {
+      "exercise": "pass",
+      "inputs": "pass"
+    }
+  },
+  "false_alarms": 0,
+  "functional_pass": true,
+  "invocations": 12,
+  "missed": 0,
+  "observed_seconds": 40,
+  "passed": 4,
+  "review_ms": 773,
+  "run": "p03",
+  "shell_calls": 5,
+  "task": "anchors"
+}
