@@ -1,10 +1,18 @@
 # AI Agent Reliability Lab
 
+**Author and maintainer** · [Taahir Bhamjee](https://taahirbhamjee.space/) · [Project evidence](https://taahirbhamjee.space/evidence/)
+
 **Can a verified handoff still contain a broken program?** Yes. In one deliberately faulty example, a checker returned an empty list for every site. Its receipt agreed with the submitted code. A test against a page with two broken links exposed the error.
 
 This repository contains a runnable experiment, six first submissions and a standalone Markdown checker. You can audit the results offline or use the checker on your own documentation.
 
 [Results](RESULTS.md) · [Method](docs/method.md) · [Architecture](docs/architecture.md) · [Release notes](CHANGELOG.md)
+
+## Start with the failure
+
+[Can a verified AI agent still deliver broken code?](https://taahirbhamjee.space/writing/verified-handoff/) walks through the experiment. The faulty program is a separate synthetic control. All six agent submissions passed their assigned cases.
+
+To inspect the difference, compare the [broken input](examples/broken/index.md), the [expected findings](evidence/handoff/delivery-01/originals/example.json) and the last entry in [the control records](evidence/controls.json). The verifier requested content review with exit code 3. The deliberately faulty checker itself returned 0 and printed an empty list.
 
 ## Verify the study
 
