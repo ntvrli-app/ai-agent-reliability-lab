@@ -6,7 +6,7 @@
 
 This repository contains a runnable experiment, six first submissions and a standalone Markdown checker. You can audit the results offline or use the checker on your own documentation.
 
-[Results](RESULTS.md) · [Method](docs/method.md) · [Architecture](docs/architecture.md) · [Release notes](CHANGELOG.md)
+[Results](RESULTS.md) · [Method](docs/method.md) · [Architecture](docs/architecture.md) · [Release notes](CHANGELOG.md) · [Free skill on Agensi](https://www.agensi.io/skills/ai-agent-reliability-lab)
 
 ## Start with the failure
 
